@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Keep large dataset/model files out of GitHub
+dataset/*
+!dataset/README.txt
+models/*.keras
+models/*.h5
